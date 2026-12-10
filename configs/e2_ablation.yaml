@@ -25,7 +25,7 @@ reward:
   format_strict_end: false
 
 grpo:
-  max_steps: 150
+  max_steps: 300
   prompts_per_step: 8
   num_generations: 4                # G
   per_device_bs: 4                  # 4 x grad_accum 8 = 32 phản hồi/bước. Hết VRAM: thử 2
