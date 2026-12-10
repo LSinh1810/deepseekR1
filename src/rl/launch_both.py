@@ -50,7 +50,9 @@ def main():
                 f.close()
                 print(f"[launch] {name} kết thúc, mã thoát {p.returncode}")
         time.sleep(30)
-    sys.exit(0 if codes.get("main", 1) == 0 else 1)
+    sys.exit(
+    0 if all(code == 0 for code in codes.values()) else 1
+)
 
 
 if __name__ == "__main__":

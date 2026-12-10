@@ -41,5 +41,5 @@ grpo:
   logging_steps: 1
 
 hub:
-  repo: YOUR_HF_USER/r1-mini-grpo-noformat   # YOUR_HF_USER tự thay bằng tên tài khoản từ HF_TOKEN
+  repo: LeSinh666/r1-mini-grpo-noformat   # YOUR_HF_USER tự thay bằng tên tài khoản từ HF_TOKEN
   private: true
